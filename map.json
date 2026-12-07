@@ -1,0 +1,1206 @@
+{
+  "meta": {
+    "title": "Isometric Magic Arena Sprite Sheet & Scene Layout",
+    "sourceResolution": {
+      "width": 1200,
+      "height": 896
+    },
+    "spriteCount": 41,
+    "objectCount": 28
+  },
+  "sprites": [
+    {
+      "id": "wizard_blue_front_right",
+      "name": "藍袍巫師 (正面朝右)",
+      "category": "character",
+      "norm": {
+        "x": 0.043,
+        "y": 0.03,
+        "w": 0.094,
+        "h": 0.172
+      },
+      "px": {
+        "x": 52,
+        "y": 27,
+        "w": 113,
+        "h": 154
+      },
+      "anchor": [
+        0.46,
+        0.92
+      ]
+    },
+    {
+      "id": "wizard_blue_side_right",
+      "name": "藍袍巫師 (側面)",
+      "category": "character",
+      "norm": {
+        "x": 0.141,
+        "y": 0.032,
+        "w": 0.072,
+        "h": 0.17
+      },
+      "px": {
+        "x": 169,
+        "y": 29,
+        "w": 86,
+        "h": 152
+      },
+      "anchor": [
+        0.5,
+        0.92
+      ]
+    },
+    {
+      "id": "wizard_blue_back_right",
+      "name": "藍袍巫師 (背面朝右)",
+      "category": "character",
+      "norm": {
+        "x": 0.227,
+        "y": 0.035,
+        "w": 0.073,
+        "h": 0.166
+      },
+      "px": {
+        "x": 272,
+        "y": 31,
+        "w": 88,
+        "h": 149
+      },
+      "anchor": [
+        0.5,
+        0.92
+      ]
+    },
+    {
+      "id": "wizard_blue_back_left",
+      "name": "藍袍巫師 (背面施法)",
+      "category": "character",
+      "norm": {
+        "x": 0.302,
+        "y": 0.034,
+        "w": 0.087,
+        "h": 0.168
+      },
+      "px": {
+        "x": 362,
+        "y": 30,
+        "w": 104,
+        "h": 151
+      },
+      "anchor": [
+        0.5,
+        0.92
+      ]
+    },
+    {
+      "id": "wizard_purple_front",
+      "name": "紫袍巫師 (正面無杖)",
+      "category": "character",
+      "norm": {
+        "x": 0.39,
+        "y": 0.032,
+        "w": 0.066,
+        "h": 0.168
+      },
+      "px": {
+        "x": 468,
+        "y": 29,
+        "w": 79,
+        "h": 151
+      },
+      "anchor": [
+        0.5,
+        0.92
+      ]
+    },
+    {
+      "id": "wizard_purple_front_left",
+      "name": "紫袍巫師 (持杖朝左)",
+      "category": "character",
+      "norm": {
+        "x": 0.453,
+        "y": 0.038,
+        "w": 0.087,
+        "h": 0.162
+      },
+      "px": {
+        "x": 544,
+        "y": 34,
+        "w": 104,
+        "h": 145
+      },
+      "anchor": [
+        0.55,
+        0.92
+      ]
+    },
+    {
+      "id": "wizard_purple_cast_left",
+      "name": "紫袍巫師 (施法朝左)",
+      "category": "character",
+      "norm": {
+        "x": 0.539,
+        "y": 0.038,
+        "w": 0.087,
+        "h": 0.162
+      },
+      "px": {
+        "x": 647,
+        "y": 34,
+        "w": 104,
+        "h": 145
+      },
+      "anchor": [
+        0.55,
+        0.92
+      ]
+    },
+    {
+      "id": "wizard_purple_back",
+      "name": "紫袍巫師 (背面)",
+      "category": "character",
+      "norm": {
+        "x": 0.629,
+        "y": 0.036,
+        "w": 0.067,
+        "h": 0.163
+      },
+      "px": {
+        "x": 755,
+        "y": 32,
+        "w": 80,
+        "h": 146
+      },
+      "anchor": [
+        0.5,
+        0.92
+      ]
+    },
+    {
+      "id": "spell_water",
+      "name": "水系浪濤魔法",
+      "category": "character",
+      "norm": {
+        "x": 0.696,
+        "y": 0.064,
+        "w": 0.154,
+        "h": 0.106
+      },
+      "px": {
+        "x": 835,
+        "y": 57,
+        "w": 185,
+        "h": 95
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "spell_fire",
+      "name": "火球術魔法",
+      "category": "character",
+      "norm": {
+        "x": 0.855,
+        "y": 0.082,
+        "w": 0.134,
+        "h": 0.09
+      },
+      "px": {
+        "x": 1026,
+        "y": 73,
+        "w": 161,
+        "h": 81
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "tower_blue",
+      "name": "藍頂圓石塔",
+      "category": "building",
+      "norm": {
+        "x": 0.053,
+        "y": 0.203,
+        "w": 0.07,
+        "h": 0.244
+      },
+      "px": {
+        "x": 64,
+        "y": 182,
+        "w": 84,
+        "h": 219
+      },
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    {
+      "id": "tower_red",
+      "name": "紅頂陽台石塔",
+      "category": "building",
+      "norm": {
+        "x": 0.149,
+        "y": 0.204,
+        "w": 0.074,
+        "h": 0.245
+      },
+      "px": {
+        "x": 179,
+        "y": 183,
+        "w": 89,
+        "h": 220
+      },
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    {
+      "id": "stone_arch",
+      "name": "藤蔓殘破石拱門",
+      "category": "building",
+      "norm": {
+        "x": 0.251,
+        "y": 0.237,
+        "w": 0.102,
+        "h": 0.21
+      },
+      "px": {
+        "x": 301,
+        "y": 212,
+        "w": 122,
+        "h": 188
+      },
+      "anchor": [
+        0.5,
+        0.86
+      ]
+    },
+    {
+      "id": "wall_straight_ne",
+      "name": "殘破直線石牆",
+      "category": "building",
+      "norm": {
+        "x": 0.378,
+        "y": 0.256,
+        "w": 0.125,
+        "h": 0.191
+      },
+      "px": {
+        "x": 454,
+        "y": 229,
+        "w": 150,
+        "h": 171
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "wall_corner_inner",
+      "name": "殘破轉角石牆 (內角)",
+      "category": "building",
+      "norm": {
+        "x": 0.518,
+        "y": 0.242,
+        "w": 0.118,
+        "h": 0.207
+      },
+      "px": {
+        "x": 622,
+        "y": 217,
+        "w": 142,
+        "h": 185
+      },
+      "anchor": [
+        0.5,
+        0.84
+      ]
+    },
+    {
+      "id": "wall_corner_outer",
+      "name": "殘破轉角石牆 (外角)",
+      "category": "building",
+      "norm": {
+        "x": 0.6467,
+        "y": 0.2636,
+        "w": 0.196,
+        "h": 0.18
+      },
+      "px": {
+        "x": 776,
+        "y": 236,
+        "w": 235,
+        "h": 161
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "wall_slope_ne",
+      "name": "階梯斜坡石牆",
+      "category": "building",
+      "norm": {
+        "x": 0.849,
+        "y": 0.252,
+        "w": 0.12,
+        "h": 0.196
+      },
+      "px": {
+        "x": 1019,
+        "y": 226,
+        "w": 144,
+        "h": 176
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "tree_oak",
+      "name": "茂密橡樹",
+      "category": "nature",
+      "norm": {
+        "x": 0.029,
+        "y": 0.442,
+        "w": 0.132,
+        "h": 0.2
+      },
+      "px": {
+        "x": 35,
+        "y": 396,
+        "w": 158,
+        "h": 179
+      },
+      "anchor": [
+        0.5,
+        0.88
+      ]
+    },
+    {
+      "id": "tree_pine_large",
+      "name": "高大針葉松",
+      "category": "nature",
+      "norm": {
+        "x": 0.171,
+        "y": 0.455,
+        "w": 0.072,
+        "h": 0.177
+      },
+      "px": {
+        "x": 205,
+        "y": 408,
+        "w": 86,
+        "h": 159
+      },
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    {
+      "id": "tree_pine_small",
+      "name": "小型針葉松",
+      "category": "nature",
+      "norm": {
+        "x": 0.259,
+        "y": 0.483,
+        "w": 0.072,
+        "h": 0.144
+      },
+      "px": {
+        "x": 311,
+        "y": 433,
+        "w": 86,
+        "h": 129
+      },
+      "anchor": [
+        0.5,
+        0.9
+      ]
+    },
+    {
+      "id": "bush_large",
+      "name": "大型灌木叢",
+      "category": "nature",
+      "norm": {
+        "x": 0.351,
+        "y": 0.519,
+        "w": 0.092,
+        "h": 0.11
+      },
+      "px": {
+        "x": 421,
+        "y": 465,
+        "w": 110,
+        "h": 99
+      },
+      "anchor": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "id": "bush_small",
+      "name": "小型灌木叢",
+      "category": "nature",
+      "norm": {
+        "x": 0.45,
+        "y": 0.552,
+        "w": 0.06,
+        "h": 0.072
+      },
+      "px": {
+        "x": 540,
+        "y": 495,
+        "w": 72,
+        "h": 65
+      },
+      "anchor": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "id": "grass_wide",
+      "name": "寬叢野草",
+      "category": "nature",
+      "norm": {
+        "x": 0.515,
+        "y": 0.532,
+        "w": 0.087,
+        "h": 0.087
+      },
+      "px": {
+        "x": 618,
+        "y": 477,
+        "w": 104,
+        "h": 78
+      },
+      "anchor": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "id": "grass_tall",
+      "name": "細長草叢",
+      "category": "nature",
+      "norm": {
+        "x": 0.609,
+        "y": 0.529,
+        "w": 0.064,
+        "h": 0.082
+      },
+      "px": {
+        "x": 731,
+        "y": 474,
+        "w": 77,
+        "h": 73
+      },
+      "anchor": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "id": "grass_pebble",
+      "name": "草與碎石",
+      "category": "nature",
+      "norm": {
+        "x": 0.679,
+        "y": 0.533,
+        "w": 0.057,
+        "h": 0.075
+      },
+      "px": {
+        "x": 815,
+        "y": 478,
+        "w": 68,
+        "h": 67
+      },
+      "anchor": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "id": "rock_mossy",
+      "name": "苔蘚巨石",
+      "category": "nature",
+      "norm": {
+        "x": 0.747,
+        "y": 0.509,
+        "w": 0.119,
+        "h": 0.102
+      },
+      "px": {
+        "x": 896,
+        "y": 456,
+        "w": 143,
+        "h": 91
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "crystal_pedestal",
+      "name": "魔法水晶底座",
+      "category": "nature",
+      "norm": {
+        "x": 0.883,
+        "y": 0.4412,
+        "w": 0.074,
+        "h": 0.191
+      },
+      "px": {
+        "x": 1060,
+        "y": 395,
+        "w": 89,
+        "h": 171
+      },
+      "anchor": [
+        0.5,
+        0.88
+      ]
+    },
+    {
+      "id": "stall_potion_1",
+      "name": "藥水市集攤位 A",
+      "category": "prop",
+      "norm": {
+        "x": 0.04,
+        "y": 0.641,
+        "w": 0.121,
+        "h": 0.199
+      },
+      "px": {
+        "x": 48,
+        "y": 574,
+        "w": 145,
+        "h": 178
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "stall_potion_2",
+      "name": "藥水市集攤位 B",
+      "category": "prop",
+      "norm": {
+        "x": 0.179,
+        "y": 0.634,
+        "w": 0.118,
+        "h": 0.199
+      },
+      "px": {
+        "x": 215,
+        "y": 568,
+        "w": 142,
+        "h": 178
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "crates_stack",
+      "name": "堆疊木箱組",
+      "category": "prop",
+      "norm": {
+        "x": 0.356,
+        "y": 0.642,
+        "w": 0.109,
+        "h": 0.148
+      },
+      "px": {
+        "x": 427,
+        "y": 575,
+        "w": 131,
+        "h": 133
+      },
+      "anchor": [
+        0.5,
+        0.84
+      ]
+    },
+    {
+      "id": "barrel_1",
+      "name": "橡木桶 A",
+      "category": "prop",
+      "norm": {
+        "x": 0.471,
+        "y": 0.679,
+        "w": 0.055,
+        "h": 0.092
+      },
+      "px": {
+        "x": 565,
+        "y": 608,
+        "w": 66,
+        "h": 82
+      },
+      "anchor": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "id": "barrel_2",
+      "name": "橡木桶 B",
+      "category": "prop",
+      "norm": {
+        "x": 0.527,
+        "y": 0.671,
+        "w": 0.055,
+        "h": 0.098
+      },
+      "px": {
+        "x": 632,
+        "y": 601,
+        "w": 66,
+        "h": 88
+      },
+      "anchor": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "id": "chest_single",
+      "name": "木製寶箱",
+      "category": "prop",
+      "norm": {
+        "x": 0.596,
+        "y": 0.693,
+        "w": 0.059,
+        "h": 0.088
+      },
+      "px": {
+        "x": 715,
+        "y": 621,
+        "w": 71,
+        "h": 79
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "stone_rubble",
+      "name": "倒塌碎石堆",
+      "category": "prop",
+      "norm": {
+        "x": 0.689,
+        "y": 0.64,
+        "w": 0.128,
+        "h": 0.144
+      },
+      "px": {
+        "x": 827,
+        "y": 573,
+        "w": 154,
+        "h": 129
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "barrel_and_chest",
+      "name": "木桶與寶箱組合",
+      "category": "prop",
+      "norm": {
+        "x": 0.847,
+        "y": 0.652,
+        "w": 0.108,
+        "h": 0.121
+      },
+      "px": {
+        "x": 1016,
+        "y": 584,
+        "w": 130,
+        "h": 108
+      },
+      "anchor": [
+        0.5,
+        0.82
+      ]
+    },
+    {
+      "id": "tile_stone_clean",
+      "name": "標準灰色石板",
+      "category": "floor",
+      "norm": {
+        "x": 0.029,
+        "y": 0.843,
+        "w": 0.118,
+        "h": 0.116
+      },
+      "px": {
+        "x": 35,
+        "y": 755,
+        "w": 142,
+        "h": 104
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "tile_stone_moss",
+      "name": "青苔灰石板",
+      "category": "floor",
+      "norm": {
+        "x": 0.151,
+        "y": 0.843,
+        "w": 0.118,
+        "h": 0.116
+      },
+      "px": {
+        "x": 181,
+        "y": 755,
+        "w": 142,
+        "h": 104
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "tile_stone_curved",
+      "name": "弧紋扇形石板",
+      "category": "floor",
+      "norm": {
+        "x": 0.274,
+        "y": 0.843,
+        "w": 0.118,
+        "h": 0.116
+      },
+      "px": {
+        "x": 329,
+        "y": 755,
+        "w": 142,
+        "h": 104
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "magic_ring_split",
+      "name": "四片組合魔法環",
+      "category": "floor",
+      "norm": {
+        "x": 0.414,
+        "y": 0.789,
+        "w": 0.215,
+        "h": 0.186
+      },
+      "px": {
+        "x": 497,
+        "y": 707,
+        "w": 258,
+        "h": 167
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "magic_arc_quarter",
+      "name": "四分之一魔法弧片",
+      "category": "floor",
+      "norm": {
+        "x": 0.645,
+        "y": 0.793,
+        "w": 0.144,
+        "h": 0.17
+      },
+      "px": {
+        "x": 774,
+        "y": 711,
+        "w": 173,
+        "h": 152
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "magic_circle_full",
+      "name": "完整圓形魔法陣",
+      "category": "floor",
+      "norm": {
+        "x": 0.797,
+        "y": 0.794,
+        "w": 0.178,
+        "h": 0.175
+      },
+      "px": {
+        "x": 956,
+        "y": 711,
+        "w": 214,
+        "h": 157
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "scene": {
+    "canvasWidth": 1200,
+    "canvasHeight": 900,
+    "grid": {
+      "cols": 9,
+      "rows": 9,
+      "originX": 600,
+      "originY": 222,
+      "halfW": 58,
+      "halfH": 34,
+      "specialTiles": {
+        "7,1": "tile_stone_curved",
+        "7,2": "tile_stone_curved",
+        "6,1": "tile_stone_curved",
+        "1,0": "tile_stone_moss",
+        "0,2": "tile_stone_moss",
+        "2,7": "tile_stone_moss",
+        "6,7": "tile_stone_moss",
+        "8,2": "tile_stone_moss"
+      }
+    },
+    "objects": [
+      {
+        "uid": "obj_magic_circle",
+        "spriteId": "magic_circle_full",
+        "x": 600,
+        "y": 492,
+        "scaleX": 2.38,
+        "scaleY": 1.98,
+        "flipX": false,
+        "z": 100,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_tower_blue",
+        "spriteId": "tower_blue",
+        "x": 600,
+        "y": 245,
+        "scaleX": 1.15,
+        "scaleY": 1.15,
+        "flipX": false,
+        "z": 245,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_wall_tl",
+        "spriteId": "wall_straight_ne",
+        "x": 494,
+        "y": 280,
+        "scaleX": 0.96,
+        "scaleY": 0.96,
+        "flipX": false,
+        "z": 278,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_crystal_tl",
+        "spriteId": "crystal_pedestal",
+        "x": 416,
+        "y": 318,
+        "scaleX": 0.72,
+        "scaleY": 0.72,
+        "flipX": false,
+        "z": 315,
+        "anim": "float"
+      },
+      {
+        "uid": "obj_bush_tl",
+        "spriteId": "bush_small",
+        "x": 388,
+        "y": 334,
+        "scaleX": 0.88,
+        "scaleY": 0.88,
+        "flipX": false,
+        "z": 332,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_pine_tl",
+        "spriteId": "tree_pine_large",
+        "x": 268,
+        "y": 392,
+        "scaleX": 1.12,
+        "scaleY": 1.12,
+        "flipX": false,
+        "z": 382,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_stall_tl",
+        "spriteId": "stall_potion_1",
+        "x": 212,
+        "y": 446,
+        "scaleX": 0.9,
+        "scaleY": 0.9,
+        "flipX": false,
+        "z": 432,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_oak_left",
+        "spriteId": "tree_oak",
+        "x": 104,
+        "y": 486,
+        "scaleX": 1.18,
+        "scaleY": 1.18,
+        "flipX": false,
+        "z": 468,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_crystal_left",
+        "spriteId": "crystal_pedestal",
+        "x": 150,
+        "y": 550,
+        "scaleX": 0.98,
+        "scaleY": 0.98,
+        "flipX": false,
+        "z": 536,
+        "anim": "float"
+      },
+      {
+        "uid": "obj_wall_tr1",
+        "spriteId": "wall_straight_ne",
+        "x": 716,
+        "y": 286,
+        "scaleX": 0.95,
+        "scaleY": 0.95,
+        "flipX": true,
+        "z": 282,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_arch_tr",
+        "spriteId": "stone_arch",
+        "x": 832,
+        "y": 358,
+        "scaleX": 1.08,
+        "scaleY": 1.08,
+        "flipX": false,
+        "z": 355,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_wall_tr2",
+        "spriteId": "wall_slope_ne",
+        "x": 940,
+        "y": 430,
+        "scaleX": 0.88,
+        "scaleY": 0.88,
+        "flipX": true,
+        "z": 424,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_barrel_chest_tr",
+        "spriteId": "barrel_and_chest",
+        "x": 1036,
+        "y": 480,
+        "scaleX": 0.85,
+        "scaleY": 0.85,
+        "flipX": false,
+        "z": 472,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_crystal_right",
+        "spriteId": "crystal_pedestal",
+        "x": 1094,
+        "y": 528,
+        "scaleX": 0.98,
+        "scaleY": 0.98,
+        "flipX": false,
+        "z": 518,
+        "anim": "float"
+      },
+      {
+        "uid": "obj_bush_right",
+        "spriteId": "bush_small",
+        "x": 1056,
+        "y": 562,
+        "scaleX": 0.95,
+        "scaleY": 0.95,
+        "flipX": false,
+        "z": 556,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_wizard_blue",
+        "spriteId": "wizard_blue_front_right",
+        "x": 332,
+        "y": 520,
+        "scaleX": 0.96,
+        "scaleY": 0.96,
+        "flipX": false,
+        "z": 522,
+        "anim": "breathe"
+      },
+      {
+        "uid": "obj_wizard_purple",
+        "spriteId": "wizard_purple_cast_left",
+        "x": 870,
+        "y": 522,
+        "scaleX": 0.96,
+        "scaleY": 0.96,
+        "flipX": false,
+        "z": 524,
+        "anim": "breathe"
+      },
+      {
+        "uid": "obj_spell_water",
+        "spriteId": "spell_water",
+        "x": 485,
+        "y": 446,
+        "scaleX": 1.15,
+        "scaleY": 1.15,
+        "flipX": false,
+        "z": 560,
+        "anim": "spell_left"
+      },
+      {
+        "uid": "obj_spell_fire",
+        "spriteId": "spell_fire",
+        "x": 730,
+        "y": 454,
+        "scaleX": 1.1,
+        "scaleY": 1.1,
+        "flipX": false,
+        "z": 562,
+        "anim": "spell_right"
+      },
+      {
+        "uid": "obj_wall_bl1",
+        "spriteId": "wall_slope_ne",
+        "x": 204,
+        "y": 602,
+        "scaleX": 0.72,
+        "scaleY": 0.72,
+        "flipX": true,
+        "z": 600,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_wall_bl2",
+        "spriteId": "wall_straight_ne",
+        "x": 406,
+        "y": 716,
+        "scaleX": 0.88,
+        "scaleY": 0.88,
+        "flipX": true,
+        "z": 712,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_crates_bl",
+        "spriteId": "crates_stack",
+        "x": 524,
+        "y": 774,
+        "scaleX": 0.65,
+        "scaleY": 0.65,
+        "flipX": false,
+        "z": 765,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_barrel_bl",
+        "spriteId": "barrel_1",
+        "x": 545,
+        "y": 792,
+        "scaleX": 0.78,
+        "scaleY": 0.78,
+        "flipX": false,
+        "z": 785,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_crates_br",
+        "spriteId": "crates_stack",
+        "x": 660,
+        "y": 766,
+        "scaleX": 0.62,
+        "scaleY": 0.62,
+        "flipX": true,
+        "z": 758,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_chest_br",
+        "spriteId": "chest_single",
+        "x": 682,
+        "y": 794,
+        "scaleX": 0.88,
+        "scaleY": 0.88,
+        "flipX": true,
+        "z": 788,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_pine_br1",
+        "spriteId": "tree_pine_large",
+        "x": 736,
+        "y": 752,
+        "scaleX": 0.92,
+        "scaleY": 0.92,
+        "flipX": false,
+        "z": 742,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_pine_br2",
+        "spriteId": "tree_pine_small",
+        "x": 776,
+        "y": 726,
+        "scaleX": 0.92,
+        "scaleY": 0.92,
+        "flipX": false,
+        "z": 720,
+        "anim": "none"
+      },
+      {
+        "uid": "obj_tower_red",
+        "spriteId": "tower_red",
+        "x": 600,
+        "y": 816,
+        "scaleX": 1.15,
+        "scaleY": 1.15,
+        "flipX": false,
+        "z": 825,
+        "anim": "none"
+      }
+    ]
+  }
+}
